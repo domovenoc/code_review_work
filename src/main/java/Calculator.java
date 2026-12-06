@@ -1,4 +1,5 @@
 public class Calculator {
+
     public int add(int a, int b) {
         return a + b;
     }
@@ -24,5 +25,20 @@ public class Calculator {
         int mulPart = times(sumPart, 3);
         int divPart = div(20, 4);
         return dif(mulPart, divPart);
+
+    public int add(int a, int b){
+        return a + b;
+    }
+    public int dif(int a, int b){
+        return a - b;
+    }
+    public int div(int a, int b){
+        return (a / b);
+    }
+    public int times(int a, int b){
+        return (a * b);
+    }
+    public int solver(){
+        return (a + b * b / a * a);
     }
 }
